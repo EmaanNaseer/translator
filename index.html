@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/translator/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lumina Translate - Premium Translation Tool</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script type="module" crossorigin src="/translator/assets/index-CZ37slzw.js"></script>
+  <link rel="stylesheet" crossorigin href="/translator/assets/index-Cg6DiQZY.css">
+</head>
+
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <div class="app-container">
+        <header>
+            <div class="logo">
+                <i class="fa-solid fa-language"></i>
+                <h1>Lumina Translate</h1>
+            </div>
+            <div class="theme-toggle" id="theme-toggle">
+                <i class="fa-solid fa-moon"></i>
+            </div>
+        </header>
+
+        <main class="translation-workspace">
+            <!-- Source Language Panel -->
+            <div class="panel source-panel">
+                <div class="panel-header">
+                    <select id="source-lang-select" class="lang-select">
+                        <!-- Options populated by JS -->
+                        <option value="en-GB" selected>English</option>
+                    </select>
+                    <div class="panel-actions">
+                        <!-- Additional actions if needed -->
+                    </div>
+                </div>
+                <div class="text-area-wrapper">
+                    <textarea id="source-text" placeholder="Enter text to translate..." maxlength="5000"></textarea>
+                    <div class="char-count"><span id="char-count">0</span>/5000</div>
+                </div>
+                <div class="panel-footer">
+                    <button class="icon-btn" id="speak-source" title="Listen">
+                        <i class="fa-solid fa-volume-high"></i>
+                    </button>
+                    <button class="icon-btn" id="copy-source" title="Copy">
+                        <i class="fa-regular fa-copy"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Swap Control -->
+            <div class="swap-control">
+                <button id="swap-btn" class="swap-btn" title="Swap Languages">
+                    <i class="fa-solid fa-arrow-right-arrow-left"></i>
+                </button>
+            </div>
+
+            <!-- Target Language Panel -->
+            <div class="panel target-panel">
+                <div class="panel-header">
+                    <select id="target-lang-select" class="lang-select">
+                        <!-- Options populated by JS -->
+                        <option value="es-ES" selected>Spanish</option>
+                    </select>
+                </div>
+                <div class="text-area-wrapper output-wrapper">
+                    <div id="target-text" class="output-text" contenteditable="false"></div>
+                    <div class="loader hidden" id="loader">
+                        <div class="spinner"></div>
+                    </div>
+                </div>
+                <div class="panel-footer">
+                    <button class="icon-btn" id="speak-target" title="Listen">
+                        <i class="fa-solid fa-volume-high"></i>
+                    </button>
+                    <button class="icon-btn" id="copy-target" title="Copy">
+                        <i class="fa-regular fa-copy"></i>
+                    </button>
+                </div>
+            </div>
+        </main>
+
+        <div class="translate-action">
+            <button id="translate-btn" class="primary-btn">
+                <span>Translate</span>
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+        </div>
+    </div>
+</body>
+
+</html>
